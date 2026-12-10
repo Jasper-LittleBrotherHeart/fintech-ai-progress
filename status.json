@@ -136,23 +136,28 @@
   },
   "gpu": {
     "name": "NVIDIA GeForce RTX 4060 Ti",
-    "util": 11,
-    "mem_used": 2430,
+    "util": 98,
+    "mem_used": 3230,
     "mem_total": 16380,
-    "temp": 54
+    "temp": 64
   },
   "has_api_key": false,
   "masked_key": "",
   "logs": "    response = self._request(http_request, http_options, stream=False)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 2163, in _request\n    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 470, in __call__\n    do = self.iter(retry_state=retry_state)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 371, in iter\n    result = action(retry_state)\n             ^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 413, in exc_check\n    raise retry_exc.reraise()\n          ^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 184, in reraise\n    raise self.last_attempt.result()\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"python\", line 449, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"python\", line 401, in __get_result\n    raise self._exception\n  File \"<project_dir>\", line 473, in __call__\n    result = fn(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 2140, in _request_once\n    errors.APIError.raise_for_response(response)\n  File \"<project_dir>\", line 187, in raise_for_response\n    cls.raise_error(response.status_code, response_json, response)\n  File \"<project_dir>\", line 216, in raise_error\n    raise ClientError(status_code, response_json, response)\ngoogle.genai.errors.ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}\n17:38:42 [ERROR] 流水线运行遇到异常: 子进程退出码非零 (1): <project_dir> <project_dir>\nTraceback (most recent call last):\n  File \"<project_dir>\", line 255, in main\n    run_streamed([str(VENV_PYTHON), str(PROJECT_ROOT / \"src\" / \"stage4_gemini_debate_and_backtest.py\")], logger)\n  File \"<project_dir>\", line 58, in run_streamed\n    raise RuntimeError(f\"子进程退出码非零 ({ret}): {' '.join(str(x) for x in cmd)}\")\nRuntimeError: 子进程退出码非零 (1): <project_dir> <project_dir>\n17:47:53 [INFO] ========== 全自动实验流水线启动 (网络代理: http://127.0.0.1:7897) ==========\n17:47:57 [INFO] 检测到本地 GPU 虚拟环境已完整就绪 -> ENV_READY: 2.6.0+cu124 NVIDIA GeForce RTX 4060 Ti\n17:47:57 [INFO] 检测到阶段 1 产物已存在，直接复用缓存。\n17:47:57 [INFO] 检测到阶段 2 产物已存在，直接复用缓存。\n17:47:57 [INFO] 检测到阶段 3 产物已存在，直接复用缓存。\n17:47:57 [INFO] 执行命令: <project_dir> <project_dir>\n17:48:00 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n17:48:00 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n17:48:02 [INFO] [模型实测连通] gemini-3.8-flash -> OK\n17:48:02 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.8-flash\n17:48:02 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.8-flash\n17:48:02 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n17:48:02 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n17:48:02 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n17:48:02 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n17:55:53 [INFO] 已从 SEC 官方主表精确匹配 50/50 家跨行业上市公司 CIK。",
   "figures": [
     {
+      "name": "fig00_method_architecture.png",
+      "mtime": 1796897586,
+      "caption": "fig00_method_architecture.png"
+    },
+    {
       "name": "fig01_pit_fundamentals.png",
-      "mtime": 1796892327,
+      "mtime": 1796897587,
       "caption": "图 1：20 只科技股最新已公布的营收增速与研发/利润率分布（已隐藏股票名防作弊）"
     },
     {
       "name": "fig02_kronos_loss_and_mc_fan.png",
-      "mtime": 1796893192,
+      "mtime": 1796897588,
       "caption": "图 2：K 线预测模型训练误差下降曲线 & 未来 5 天 32 种涨跌走势扇形图"
     },
     {
