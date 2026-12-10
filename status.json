@@ -2,9 +2,9 @@
   "state": {
     "project_title": "AI 量化选股与风控期末项目 · 实时进度看板",
     "started_at": "2026-12-10 15:53:19",
-    "updated_at": "2026-12-10 19:17:34",
+    "updated_at": "2026-12-10 19:18:04",
     "overall_status": "running",
-    "overall_progress": 77.0,
+    "overall_progress": 77.6,
     "current_banner": "第 5 步：正在开展 10 大 GICS 一级行业 50 股全市场大规模扩展实验（4万根K线 + 行业分散风控）...",
     "stages": [
       {
@@ -52,8 +52,8 @@
         "title": "第 5 步：10 大行业 50 股全市场大规模扩展验证",
         "owner": "全员联合",
         "status": "in_progress",
-        "progress": 21,
-        "detail": "对齐全行业 SEC 财报与 8-K (23/50): GS [金融服务]"
+        "progress": 24,
+        "detail": "对齐全行业 SEC 财报与 8-K (34/50): UNP [工业制造]"
       },
       {
         "id": "stage5",
@@ -149,8 +149,8 @@
   },
   "gpu": {
     "name": "NVIDIA GeForce RTX 4060 Ti",
-    "util": 14,
-    "mem_used": 2599,
+    "util": 20,
+    "mem_used": 2586,
     "mem_total": 16380,
     "temp": 52
   },
