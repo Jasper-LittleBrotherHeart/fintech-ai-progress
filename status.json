@@ -2,9 +2,9 @@
   "state": {
     "project_title": "AI 量化选股与风控期末项目 · 实时进度看板",
     "started_at": "2026-12-10 15:53:19",
-    "updated_at": "2026-12-10 17:47:58",
+    "updated_at": "2026-12-10 17:48:34",
     "overall_status": "running",
-    "overall_progress": 68.4,
+    "overall_progress": 69.1,
     "current_banner": "阶段 4/5：正在验证 Gemini API 密钥并启动分级多角色多空辩论回测...",
     "stages": [
       {
@@ -44,8 +44,8 @@
         "title": "第 4 步：AI 多空辩论会 + 6 组策略模拟炒股回测",
         "owner": "成员 4",
         "status": "in_progress",
-        "progress": 2,
-        "detail": "已读取密钥，正在验证 Gemini Flash / Pro 接口连通性..."
+        "progress": 5,
+        "detail": "融合策略多空辩论(M2): 已完成 12/660 个截面决策"
       },
       {
         "id": "stage5",
@@ -66,7 +66,18 @@
       "纯K线概率选股夏普率": "0.87",
       "胜率预期校准误差 (ECE)": "0.3009 (Brier=0.3550)"
     },
-    "recent_debates": [],
+    "recent_debates": [
+      {
+        "asset": "TECH_ASSET_11",
+        "date": "2026-03-31",
+        "tier": "Pro 三步多空辩论",
+        "stance": "AVOID",
+        "conviction": "-0.75",
+        "bull": "标的凭借47.32%的高净利率与仅5.32%的低长期负债率展现强劲基本面底色，在较52周高点深度回调31.43%、RSI达36.1逼近超卖时，Kronos模拟录得53.1%的正收益胜率与+0",
+        "bear": "多头所谓超跌反弹被放量阴跌与严重不对称的尾部风险击穿，5.41%的高路径标准差伴随-14.68%的5% CVaR，预示着远未见底的左尾崩塌风险。 标的下行风险呈现高度左偏不对称：5日内路径标",
+        "judge": "空头对尾部风险的警示明显更有说服力，高达近15%的极端下跌风险使得盈亏比严重失衡。尽管公司基本面质地优秀且股价超跌，但下行敞口过大，现阶段不宜盲目左侧抄底。"
+      }
+    ],
     "deliverables": [
       "pit_multimodal_context.parquet",
       "kronos_mc32_signals_full.parquet",
@@ -75,10 +86,10 @@
   },
   "gpu": {
     "name": "NVIDIA GeForce RTX 4060 Ti",
-    "util": 14,
-    "mem_used": 2419,
+    "util": 13,
+    "mem_used": 2351,
     "mem_total": 16380,
-    "temp": 49
+    "temp": 50
   },
   "has_api_key": false,
   "masked_key": "",
@@ -101,7 +112,7 @@
     },
     {
       "name": "fig04_scaling_and_calibration.png",
-      "mtime": 1796895323,
+      "mtime": 1796896102,
       "caption": "图 4：小/中/大三个尺寸 K 线模型效果对比 & 预测“上涨概率”准不准的校准图"
     }
   ]
