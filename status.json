@@ -2,9 +2,9 @@
   "state": {
     "project_title": "AI 量化选股与风控期末项目 · 实时进度看板",
     "started_at": "2026-12-10 15:53:19",
-    "updated_at": "2026-12-10 19:56:55",
+    "updated_at": "2026-12-10 19:57:53",
     "overall_status": "running",
-    "overall_progress": 88.4,
+    "overall_progress": 88.6,
     "current_banner": "第 5 步：正在开展 10 大 GICS 一级行业 50 股全市场大规模扩展实验（4万根K线 + 行业分散风控）...",
     "stages": [
       {
@@ -52,8 +52,8 @@
         "title": "第 5 步：10 大行业 50 股全市场大规模扩展验证",
         "owner": "全员联合",
         "status": "in_progress",
-        "progress": 81,
-        "detail": "50股全市场融合系统(M2): 已完成 1625/1650 个跨行业决策"
+        "progress": 82,
+        "detail": "50股原版TradingAgents(B3): 已完成 50/1650 个跨行业决策"
       },
       {
         "id": "stage5",
@@ -79,6 +79,16 @@
       "分级调用算力节省": "-29.7% 调用次数"
     },
     "recent_debates": [
+      {
+        "asset": "MS50_ASSET_41 (10行业池)",
+        "date": "2026-11-17",
+        "tier": "全市场三步多空辩论",
+        "stance": "AVOID",
+        "conviction": "-0.75",
+        "bull": "尽管短期受到高层变动等事件扰动及技术面回调（20日跌幅-4.82%），但资产具备极佳的盈利质量（营业利润率49.76%、净利润率39.69%）与低负债率（长期负债/资产仅3.99%），配合K",
+        "bear": "高层变动风险叠加技术面动能衰竭（20日动能排名降至22%），多头盲目寄望于滞后高利润率，却无视Kronos预测胜率仅34.4%及5% CVaR深达-12.94%的下行风险。 多头盲目推崇Q9",
+        "judge": "尽管公司基本面盈利质量极高且债务负担较轻，但高管变动叠加近期技术动能衰竭导致短期胜率仅为34.4%。鉴于5日5% CVaR达到-12.94%的极高尾部下行风险，触发风控一票否决机制，建议暂时回避。"
+      },
       {
         "asset": "MS50_ASSET_30 (10行业池)",
         "date": "2026-11-10",
@@ -128,16 +138,6 @@
         "bull": "尽管Kronos预测短期偏空，但公司凭14.29%的营业利润率与9.96%的净利率展现出扎实盈利质量，叠加5日+7.21%的动能反弹与40.18%的可控负债率，具备强劲的看涨修复弹性。 SE",
         "bear": "多头所谓的“基本面修复”仅建立在无量反弹（5日量比仅0.95x）与滞后财报之上，RSI达64.4显现超买隐患，无法掩盖60日-5.55%的下行趋势及Kronos预测中仅9.4%的看涨胜率与-",
         "judge": "Kronos预测未来5日胜率仅9.4%且均值收益为-4.24%，5% CVaR高达-8.79%显现严重尾部风险。技术面无量反弹难以抵消严重的下行不对称性，触发尾部风险一票否决。"
-      },
-      {
-        "asset": "MS50_ASSET_23 (10行业池)",
-        "date": "2026-10-13",
-        "tier": "全市场三步多空辩论",
-        "stance": "AVOID",
-        "conviction": "-0.68",
-        "bull": "依托52.71%的超高营业利润率与42.74%的净利率，公司展现出极强的资产盈利质量，结合仅35.33%的长期债务占比与7.39%的营收增长，短期股价回调为多头提供了具备坚实基本面支撑的逢低",
-        "bear": "多头依赖滞后166天的财报数据忽视60日累计下跌8.73%的中期破位趋势，而Kronos仅15.6%的胜率与+0.44%的上行上限表明近5日+3.78%的反弹仅为超跌反弹假象。 尾部风险极度",
-        "judge": "财报披露滞后达166天难以支撑近期定价，且Kronos模型预测5日胜率仅为15.6%，近期反弹难改60日中期下行趋势。5% CVaR深达-2.56%而上行95%分位数仅+0.44%，极度不对称的下行尾部风险触发风险否决。"
       }
     ],
     "deliverables": [
@@ -149,14 +149,14 @@
   },
   "gpu": {
     "name": "NVIDIA GeForce RTX 4060 Ti",
-    "util": 46,
-    "mem_used": 4600,
+    "util": 44,
+    "mem_used": 4616,
     "mem_total": 16380,
-    "temp": 54
+    "temp": 53
   },
   "has_api_key": false,
   "masked_key": "",
-  "logs": "19:15:18 [INFO] 检测到阶段 2 产物已存在，直接复用缓存。\n19:15:18 [INFO] 检测到阶段 3 产物已存在，直接复用缓存。\n19:15:18 [INFO] 执行命令: <project_dir> <project_dir>\n19:15:22 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:15:22 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:15:23 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:15:23 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:15:23 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:15:23 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:15:23 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n19:15:23 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n19:15:23 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n19:15:23 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n19:15:23 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:15:23 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:15:23 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:15:23 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:15:23 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...\n19:15:23 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...\n19:15:53 [INFO] 阶段 4 完成！融合策略(M2) 累计收益=+15.34%, Sharpe=0.77, 最大回撤=-17.56%, API 调用节省=29.7%\n19:15:53 [INFO] 阶段 4 完成！融合策略(M2) 累计收益=+15.34%, Sharpe=0.77, 最大回撤=-17.56%, API 调用节省=29.7%\n19:15:53 [INFO] 执行命令: <project_dir> <project_dir>\n19:15:54 [INFO] 已从 SEC 官方主表精确匹配 50/50 家跨行业上市公司 CIK。\n19:15:54 [INFO] 已从 SEC 官方主表精确匹配 50/50 家跨行业上市公司 CIK。\n19:15:54 [INFO] 全市场 50 股池：复用已有 9 股，增量拉取 41 只跨行业蓝筹股日 K 线...\n19:15:54 [INFO] 全市场 50 股池：复用已有 9 股，增量拉取 41 只跨行业蓝筹股日 K 线...\n19:16:52 [INFO] 10 大行业 50 股日频行情已保存: 40,000 根 K 线\n19:16:52 [INFO] 10 大行业 50 股日频行情已保存: 40,000 根 K 线\n19:18:49 [INFO] 10 大行业 50 股 SEC 季度营收按披露日覆盖率: 50/50\n19:18:49 [INFO] 10 大行业 50 股 SEC 季度营收按披露日覆盖率: 50/50\n19:19:35 [INFO] 全市场 50 股滑动窗口: Train=15,500, Val=6,050, Test=8,200\n19:19:35 [INFO] 全市场 50 股滑动窗口: Train=15,500, Val=6,050, Test=8,200\nLoading weights from local directory\nLoading weights from local directory\n19:20:20 [INFO] [全行业50股 Kronos 微调 Epoch 1/4] Val Horizon Loss=3.05820 (Best=3.18301)\n19:20:20 [INFO] [全行业50股 Kronos 微调 Epoch 1/4] Val Horizon Loss=3.05820 (Best=3.18301)\n19:20:58 [INFO] [全行业50股 Kronos 微调 Epoch 2/4] Val Horizon Loss=2.65629 (Best=3.05820)\n19:20:58 [INFO] [全行业50股 Kronos 微调 Epoch 2/4] Val Horizon Loss=2.65629 (Best=3.05820)\n19:21:37 [INFO] [全行业50股 Kronos 微调 Epoch 3/4] Val Horizon Loss=2.51512 (Best=2.65629)\n19:21:37 [INFO] [全行业50股 Kronos 微调 Epoch 3/4] Val Horizon Loss=2.51512 (Best=2.65629)\n19:22:14 [INFO] [全行业50股 Kronos 微调 Epoch 4/4] Val Horizon Loss=2.48099 (Best=2.51512)\n19:22:14 [INFO] [全行业50股 Kronos 微调 Epoch 4/4] Val Horizon Loss=2.48099 (Best=2.51512)\nLoading weights from local directory\n19:25:22 [INFO] 全市场 50 股盲测调仓面板就绪: 33 个调仓周 x 50 股 = 1,650 个跨行业截面决策点\n19:25:22 [INFO] 全市场 50 股盲测调仓面板就绪: 33 个调仓周 x 50 股 = 1,650 个跨行业截面决策点\n19:25:25 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:25:25 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:25:26 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:25:26 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:25:26 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:25:26 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:25:27 [INFO] [50股全市场辩论加速] 轻量通道: gemini-3.5-flash-lite | 深度三步辩论通道: gemini-3.5-flash\n19:25:27 [INFO] [50股全市场辩论加速] 轻量通道: gemini-3.5-flash-lite | 深度三步辩论通道: gemini-3.5-flash\n19:25:27 [INFO] 运行 10 大行业 50 股完整融合系统 (M2_Ours_MS50)...\n19:25:27 [INFO] 运行 10 大行业 50 股完整融合系统 (M2_Ours_MS50)...",
+  "logs": "19:15:18 [INFO] 执行命令: <project_dir> <project_dir>\n19:15:22 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:15:22 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:15:23 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:15:23 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:15:23 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:15:23 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:15:23 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n19:15:23 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n19:15:23 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n19:15:23 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n19:15:23 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:15:23 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:15:23 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:15:23 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:15:23 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...\n19:15:23 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...\n19:15:53 [INFO] 阶段 4 完成！融合策略(M2) 累计收益=+15.34%, Sharpe=0.77, 最大回撤=-17.56%, API 调用节省=29.7%\n19:15:53 [INFO] 阶段 4 完成！融合策略(M2) 累计收益=+15.34%, Sharpe=0.77, 最大回撤=-17.56%, API 调用节省=29.7%\n19:15:53 [INFO] 执行命令: <project_dir> <project_dir>\n19:15:54 [INFO] 已从 SEC 官方主表精确匹配 50/50 家跨行业上市公司 CIK。\n19:15:54 [INFO] 已从 SEC 官方主表精确匹配 50/50 家跨行业上市公司 CIK。\n19:15:54 [INFO] 全市场 50 股池：复用已有 9 股，增量拉取 41 只跨行业蓝筹股日 K 线...\n19:15:54 [INFO] 全市场 50 股池：复用已有 9 股，增量拉取 41 只跨行业蓝筹股日 K 线...\n19:16:52 [INFO] 10 大行业 50 股日频行情已保存: 40,000 根 K 线\n19:16:52 [INFO] 10 大行业 50 股日频行情已保存: 40,000 根 K 线\n19:18:49 [INFO] 10 大行业 50 股 SEC 季度营收按披露日覆盖率: 50/50\n19:18:49 [INFO] 10 大行业 50 股 SEC 季度营收按披露日覆盖率: 50/50\n19:19:35 [INFO] 全市场 50 股滑动窗口: Train=15,500, Val=6,050, Test=8,200\n19:19:35 [INFO] 全市场 50 股滑动窗口: Train=15,500, Val=6,050, Test=8,200\nLoading weights from local directory\nLoading weights from local directory\n19:20:20 [INFO] [全行业50股 Kronos 微调 Epoch 1/4] Val Horizon Loss=3.05820 (Best=3.18301)\n19:20:20 [INFO] [全行业50股 Kronos 微调 Epoch 1/4] Val Horizon Loss=3.05820 (Best=3.18301)\n19:20:58 [INFO] [全行业50股 Kronos 微调 Epoch 2/4] Val Horizon Loss=2.65629 (Best=3.05820)\n19:20:58 [INFO] [全行业50股 Kronos 微调 Epoch 2/4] Val Horizon Loss=2.65629 (Best=3.05820)\n19:21:37 [INFO] [全行业50股 Kronos 微调 Epoch 3/4] Val Horizon Loss=2.51512 (Best=2.65629)\n19:21:37 [INFO] [全行业50股 Kronos 微调 Epoch 3/4] Val Horizon Loss=2.51512 (Best=2.65629)\n19:22:14 [INFO] [全行业50股 Kronos 微调 Epoch 4/4] Val Horizon Loss=2.48099 (Best=2.51512)\n19:22:14 [INFO] [全行业50股 Kronos 微调 Epoch 4/4] Val Horizon Loss=2.48099 (Best=2.51512)\nLoading weights from local directory\n19:25:22 [INFO] 全市场 50 股盲测调仓面板就绪: 33 个调仓周 x 50 股 = 1,650 个跨行业截面决策点\n19:25:22 [INFO] 全市场 50 股盲测调仓面板就绪: 33 个调仓周 x 50 股 = 1,650 个跨行业截面决策点\n19:25:25 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:25:25 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:25:26 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:25:26 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:25:26 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:25:26 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:25:27 [INFO] [50股全市场辩论加速] 轻量通道: gemini-3.5-flash-lite | 深度三步辩论通道: gemini-3.5-flash\n19:25:27 [INFO] [50股全市场辩论加速] 轻量通道: gemini-3.5-flash-lite | 深度三步辩论通道: gemini-3.5-flash\n19:25:27 [INFO] 运行 10 大行业 50 股完整融合系统 (M2_Ours_MS50)...\n19:25:27 [INFO] 运行 10 大行业 50 股完整融合系统 (M2_Ours_MS50)...\n19:57:45 [INFO] 运行 10 大行业 50 股原版 TradingAgents 基线 (B3_TA_MS50)...\n19:57:45 [INFO] 运行 10 大行业 50 股原版 TradingAgents 基线 (B3_TA_MS50)...",
   "figures": [
     {
       "name": "fig00_method_architecture.png",
