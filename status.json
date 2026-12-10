@@ -2,9 +2,9 @@
   "state": {
     "project_title": "AI 量化选股与风控期末项目 · 实时进度看板",
     "started_at": "2026-12-10 15:53:19",
-    "updated_at": "2026-12-10 20:01:20",
+    "updated_at": "2026-12-10 20:01:32",
     "overall_status": "error",
-    "overall_progress": 93.0,
+    "overall_progress": 97.8,
     "current_banner": "Stage 6/6: Rendering NeurIPS English figures, 15-slide NeurIPS 2026 PPTX (with EN/ZH notes) & camera-ready NeurIPS paper PDF...",
     "stages": [
       {
@@ -60,8 +60,8 @@
         "title": "第 6 步：显著性检验 + 自动生成 15 分钟汇报 PPT",
         "owner": "成员 5",
         "status": "in_progress",
-        "progress": 12,
-        "detail": "Rendering minimal-text NeurIPS English figures (fig00..fig07) in vector PDF & 300-DPI PNG..."
+        "progress": 72,
+        "detail": "Compiling camera-ready NeurIPS LaTeX paper PDF & Beamer slides via Tectonic..."
       }
     ],
     "metrics": {
@@ -152,10 +152,10 @@
   },
   "gpu": {
     "name": "NVIDIA GeForce RTX 4060 Ti",
-    "util": 34,
-    "mem_used": 3985,
+    "util": 39,
+    "mem_used": 3981,
     "mem_total": 16380,
-    "temp": 51
+    "temp": 54
   },
   "has_api_key": false,
   "masked_key": "",
@@ -198,7 +198,7 @@
     },
     {
       "name": "fig07_multisector50_expansion.png",
-      "mtime": 1796904025,
+      "mtime": 1796904090,
       "caption": "Fig 7 (NeurIPS Style): 标普 10 大行业 50 股全市场大规模扩展净值 & GICS 行业收益归因"
     }
   ]
