@@ -2,10 +2,10 @@
   "state": {
     "project_title": "AI 量化选股与风控期末项目 · 实时进度看板",
     "started_at": "2026-12-10 15:53:19",
-    "updated_at": "2026-12-10 20:00:14",
-    "overall_status": "running",
-    "overall_progress": 93.0,
-    "current_banner": "Stage 6/6: Rendering NeurIPS English figures, 15-slide NeurIPS 2026 PPTX (with EN/ZH notes) & camera-ready NeurIPS paper PDF...",
+    "updated_at": "2026-12-10 20:00:36",
+    "overall_status": "error",
+    "overall_progress": 97.8,
+    "current_banner": "运行异常: 子进程退出码非零 (1): <脚本> <脚本>",
     "stages": [
       {
         "id": "stage0",
@@ -60,8 +60,8 @@
         "title": "第 6 步：显著性检验 + 自动生成 15 分钟汇报 PPT",
         "owner": "成员 5",
         "status": "in_progress",
-        "progress": 12,
-        "detail": "Rendering minimal-text NeurIPS English figures (fig00..fig07) in vector PDF & 300-DPI PNG..."
+        "progress": 72,
+        "detail": "Compiling camera-ready NeurIPS LaTeX paper PDF & Beamer slides via Tectonic..."
       }
     ],
     "metrics": {
@@ -152,14 +152,14 @@
   },
   "gpu": {
     "name": "NVIDIA GeForce RTX 4060 Ti",
-    "util": 44,
-    "mem_used": 3984,
+    "util": 38,
+    "mem_used": 3990,
     "mem_total": 16380,
     "temp": 50
   },
   "has_api_key": false,
   "masked_key": "",
-  "logs": "19:15:23 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:15:23 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:15:23 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:15:23 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:15:23 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n19:15:23 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n19:15:23 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n19:15:23 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n19:15:23 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:15:23 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:15:23 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:15:23 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:15:23 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...\n19:15:23 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...\n19:15:53 [INFO] 阶段 4 完成！融合策略(M2) 累计收益=+15.34%, Sharpe=0.77, 最大回撤=-17.56%, API 调用节省=29.7%\n19:15:53 [INFO] 阶段 4 完成！融合策略(M2) 累计收益=+15.34%, Sharpe=0.77, 最大回撤=-17.56%, API 调用节省=29.7%\n19:15:53 [INFO] 执行命令: <project_dir> <project_dir>\n19:15:54 [INFO] 已从 SEC 官方主表精确匹配 50/50 家跨行业上市公司 CIK。\n19:15:54 [INFO] 已从 SEC 官方主表精确匹配 50/50 家跨行业上市公司 CIK。\n19:15:54 [INFO] 全市场 50 股池：复用已有 9 股，增量拉取 41 只跨行业蓝筹股日 K 线...\n19:15:54 [INFO] 全市场 50 股池：复用已有 9 股，增量拉取 41 只跨行业蓝筹股日 K 线...\n19:16:52 [INFO] 10 大行业 50 股日频行情已保存: 40,000 根 K 线\n19:16:52 [INFO] 10 大行业 50 股日频行情已保存: 40,000 根 K 线\n19:18:49 [INFO] 10 大行业 50 股 SEC 季度营收按披露日覆盖率: 50/50\n19:18:49 [INFO] 10 大行业 50 股 SEC 季度营收按披露日覆盖率: 50/50\n19:19:35 [INFO] 全市场 50 股滑动窗口: Train=15,500, Val=6,050, Test=8,200\n19:19:35 [INFO] 全市场 50 股滑动窗口: Train=15,500, Val=6,050, Test=8,200\nLoading weights from local directory\nLoading weights from local directory\n19:20:20 [INFO] [全行业50股 Kronos 微调 Epoch 1/4] Val Horizon Loss=3.05820 (Best=3.18301)\n19:20:20 [INFO] [全行业50股 Kronos 微调 Epoch 1/4] Val Horizon Loss=3.05820 (Best=3.18301)\n19:20:58 [INFO] [全行业50股 Kronos 微调 Epoch 2/4] Val Horizon Loss=2.65629 (Best=3.05820)\n19:20:58 [INFO] [全行业50股 Kronos 微调 Epoch 2/4] Val Horizon Loss=2.65629 (Best=3.05820)\n19:21:37 [INFO] [全行业50股 Kronos 微调 Epoch 3/4] Val Horizon Loss=2.51512 (Best=2.65629)\n19:21:37 [INFO] [全行业50股 Kronos 微调 Epoch 3/4] Val Horizon Loss=2.51512 (Best=2.65629)\n19:22:14 [INFO] [全行业50股 Kronos 微调 Epoch 4/4] Val Horizon Loss=2.48099 (Best=2.51512)\n19:22:14 [INFO] [全行业50股 Kronos 微调 Epoch 4/4] Val Horizon Loss=2.48099 (Best=2.51512)\nLoading weights from local directory\n19:25:22 [INFO] 全市场 50 股盲测调仓面板就绪: 33 个调仓周 x 50 股 = 1,650 个跨行业截面决策点\n19:25:22 [INFO] 全市场 50 股盲测调仓面板就绪: 33 个调仓周 x 50 股 = 1,650 个跨行业截面决策点\n19:25:25 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:25:25 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:25:26 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:25:26 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:25:26 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:25:26 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:25:27 [INFO] [50股全市场辩论加速] 轻量通道: gemini-3.5-flash-lite | 深度三步辩论通道: gemini-3.5-flash\n19:25:27 [INFO] [50股全市场辩论加速] 轻量通道: gemini-3.5-flash-lite | 深度三步辩论通道: gemini-3.5-flash\n19:25:27 [INFO] 运行 10 大行业 50 股完整融合系统 (M2_Ours_MS50)...\n19:25:27 [INFO] 运行 10 大行业 50 股完整融合系统 (M2_Ours_MS50)...\n19:57:45 [INFO] 运行 10 大行业 50 股原版 TradingAgents 基线 (B3_TA_MS50)...\n19:57:45 [INFO] 运行 10 大行业 50 股原版 TradingAgents 基线 (B3_TA_MS50)...\n20:00:12 [INFO] 阶段 4B 全市场 50 股扩展实验完成！融合系统累计收益=+6.43%, Sharpe=0.94, 最大回撤=-4.30%, API 节省=26.8%\n20:00:12 [INFO] 阶段 4B 全市场 50 股扩展实验完成！融合系统累计收益=+6.43%, Sharpe=0.94, 最大回撤=-4.30%, API 节省=26.8%\n20:00:13 [INFO] 执行命令: <project_dir> <project_dir>",
+  "logs": "19:18:49 [INFO] 10 大行业 50 股 SEC 季度营收按披露日覆盖率: 50/50\n19:18:49 [INFO] 10 大行业 50 股 SEC 季度营收按披露日覆盖率: 50/50\n19:19:35 [INFO] 全市场 50 股滑动窗口: Train=15,500, Val=6,050, Test=8,200\n19:19:35 [INFO] 全市场 50 股滑动窗口: Train=15,500, Val=6,050, Test=8,200\nLoading weights from local directory\nLoading weights from local directory\n19:20:20 [INFO] [全行业50股 Kronos 微调 Epoch 1/4] Val Horizon Loss=3.05820 (Best=3.18301)\n19:20:20 [INFO] [全行业50股 Kronos 微调 Epoch 1/4] Val Horizon Loss=3.05820 (Best=3.18301)\n19:20:58 [INFO] [全行业50股 Kronos 微调 Epoch 2/4] Val Horizon Loss=2.65629 (Best=3.05820)\n19:20:58 [INFO] [全行业50股 Kronos 微调 Epoch 2/4] Val Horizon Loss=2.65629 (Best=3.05820)\n19:21:37 [INFO] [全行业50股 Kronos 微调 Epoch 3/4] Val Horizon Loss=2.51512 (Best=2.65629)\n19:21:37 [INFO] [全行业50股 Kronos 微调 Epoch 3/4] Val Horizon Loss=2.51512 (Best=2.65629)\n19:22:14 [INFO] [全行业50股 Kronos 微调 Epoch 4/4] Val Horizon Loss=2.48099 (Best=2.51512)\n19:22:14 [INFO] [全行业50股 Kronos 微调 Epoch 4/4] Val Horizon Loss=2.48099 (Best=2.51512)\nLoading weights from local directory\n19:25:22 [INFO] 全市场 50 股盲测调仓面板就绪: 33 个调仓周 x 50 股 = 1,650 个跨行业截面决策点\n19:25:22 [INFO] 全市场 50 股盲测调仓面板就绪: 33 个调仓周 x 50 股 = 1,650 个跨行业截面决策点\n19:25:25 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:25:25 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:25:26 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:25:26 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:25:26 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:25:26 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:25:27 [INFO] [50股全市场辩论加速] 轻量通道: gemini-3.5-flash-lite | 深度三步辩论通道: gemini-3.5-flash\n19:25:27 [INFO] [50股全市场辩论加速] 轻量通道: gemini-3.5-flash-lite | 深度三步辩论通道: gemini-3.5-flash\n19:25:27 [INFO] 运行 10 大行业 50 股完整融合系统 (M2_Ours_MS50)...\n19:25:27 [INFO] 运行 10 大行业 50 股完整融合系统 (M2_Ours_MS50)...\n19:57:45 [INFO] 运行 10 大行业 50 股原版 TradingAgents 基线 (B3_TA_MS50)...\n19:57:45 [INFO] 运行 10 大行业 50 股原版 TradingAgents 基线 (B3_TA_MS50)...\n20:00:12 [INFO] 阶段 4B 全市场 50 股扩展实验完成！融合系统累计收益=+6.43%, Sharpe=0.94, 最大回撤=-4.30%, API 节省=26.8%\n20:00:12 [INFO] 阶段 4B 全市场 50 股扩展实验完成！融合系统累计收益=+6.43%, Sharpe=0.94, 最大回撤=-4.30%, API 节省=26.8%\n20:00:13 [INFO] 执行命令: <project_dir> <project_dir>\n20:00:29 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n20:00:29 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n20:00:30 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n20:00:30 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n20:00:30 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\nTraceback (most recent call last):\n  File \"<project_dir>\", line 962, in <module>\n    run_stage5()\n  File \"<project_dir>\", line 946, in run_stage5\n    paper_pdf, paper_md = build_and_compile_neurips_paper(bundle, OUTPUT_DIR, logger=logger)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 138, in build_and_compile_neurips_paper\n    f\"{r['样本外RankIC']:+.4f} & {r['方向准确率']*100:.1f}\\\\% & \"\n                                  ~^^^^^^^^^^^^^^\nKeyError: '方向准确率'\n20:00:35 [ERROR] 流水线运行遇到异常: 子进程退出码非零 (1): <project_dir> <project_dir>\nTraceback (most recent call last):\n  File \"<project_dir>\", line 268, in main\n    run_streamed([str(VENV_PYTHON), str(PROJECT_ROOT / \"src\" / \"stage5_generate_pptx_and_deliverables.py\")], logger)\n  File \"<project_dir>\", line 58, in run_streamed\n    raise RuntimeError(f\"子进程退出码非零 ({ret}): {' '.join(str(x) for x in cmd)}\")\nRuntimeError: 子进程退出码非零 (1): <project_dir> <project_dir>",
   "figures": [
     {
       "name": "fig00_method_architecture.png",
