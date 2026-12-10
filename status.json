@@ -2,10 +2,10 @@
   "state": {
     "project_title": "AI 量化选股与风控期末项目 · 实时进度看板",
     "started_at": "2026-12-10 15:53:19",
-    "updated_at": "2026-12-10 20:08:45",
+    "updated_at": "2026-12-10 20:17:36",
     "overall_status": "completed",
-    "overall_progress": 100.0,
-    "current_banner": "🎉 All experiments (Tech-20 + S&P 10-Sector 50-Stock), NeurIPS26 English PPTX & NeurIPS Paper PDF completed!",
+    "overall_progress": 93.0,
+    "current_banner": "Stage 6/6: Rendering NeurIPS English figures, 15-slide NeurIPS 2026 PPTX (with EN/ZH notes) & camera-ready NeurIPS paper PDF...",
     "stages": [
       {
         "id": "stage0",
@@ -59,9 +59,9 @@
         "id": "stage5",
         "title": "第 6 步：显著性检验 + 自动生成 15 分钟汇报 PPT",
         "owner": "成员 5",
-        "status": "done",
-        "progress": 100,
-        "detail": "Generated NeurIPS26 English PPTX (bilingual notes), NeurIPS Paper PDF & 8 NeurIPS figures"
+        "status": "in_progress",
+        "progress": 12,
+        "detail": "Rendering minimal-text NeurIPS English figures (fig00..fig07) in vector PDF & 300-DPI PNG..."
       }
     ],
     "metrics": {
@@ -155,27 +155,27 @@
   "gpu": {
     "name": "NVIDIA GeForce RTX 4060 Ti",
     "util": 39,
-    "mem_used": 3930,
+    "mem_used": 3922,
     "mem_total": 16380,
-    "temp": 49
+    "temp": 50
   },
   "has_api_key": false,
   "masked_key": "",
-  "logs": "19:25:26 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:25:27 [INFO] [50股全市场辩论加速] 轻量通道: gemini-3.5-flash-lite | 深度三步辩论通道: gemini-3.5-flash\n19:25:27 [INFO] [50股全市场辩论加速] 轻量通道: gemini-3.5-flash-lite | 深度三步辩论通道: gemini-3.5-flash\n19:25:27 [INFO] 运行 10 大行业 50 股完整融合系统 (M2_Ours_MS50)...\n19:25:27 [INFO] 运行 10 大行业 50 股完整融合系统 (M2_Ours_MS50)...\n19:57:45 [INFO] 运行 10 大行业 50 股原版 TradingAgents 基线 (B3_TA_MS50)...\n19:57:45 [INFO] 运行 10 大行业 50 股原版 TradingAgents 基线 (B3_TA_MS50)...\n20:00:12 [INFO] 阶段 4B 全市场 50 股扩展实验完成！融合系统累计收益=+6.43%, Sharpe=0.94, 最大回撤=-4.30%, API 节省=26.8%\n20:00:12 [INFO] 阶段 4B 全市场 50 股扩展实验完成！融合系统累计收益=+6.43%, Sharpe=0.94, 最大回撤=-4.30%, API 节省=26.8%\n20:00:13 [INFO] 执行命令: <project_dir> <project_dir>\n20:00:29 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n20:00:29 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n20:00:30 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n20:00:30 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n20:00:30 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\nTraceback (most recent call last):\n  File \"<project_dir>\", line 962, in <module>\n    run_stage5()\n  File \"<project_dir>\", line 946, in run_stage5\n    paper_pdf, paper_md = build_and_compile_neurips_paper(bundle, OUTPUT_DIR, logger=logger)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 138, in build_and_compile_neurips_paper\n    f\"{r['样本外RankIC']:+.4f} & {r['方向准确率']*100:.1f}\\\\% & \"\n                                  ~^^^^^^^^^^^^^^\nKeyError: '方向准确率'\n20:00:35 [ERROR] 流水线运行遇到异常: 子进程退出码非零 (1): <project_dir> <project_dir>\nTraceback (most recent call last):\n  File \"<project_dir>\", line 268, in main\n    run_streamed([str(VENV_PYTHON), str(PROJECT_ROOT / \"src\" / \"stage5_generate_pptx_and_deliverables.py\")], logger)\n  File \"<project_dir>\", line 58, in run_streamed\n    raise RuntimeError(f\"子进程退出码非零 ({ret}): {' '.join(str(x) for x in cmd)}\")\nRuntimeError: 子进程退出码非零 (1): <project_dir> <project_dir>\n20:06:22 [WARNING] Tectonic paper compile warning (1): false\n* \\@reversemarginfalse\n* (1in=72.27pt=25.4mm, 1cm=28.453pt)\n\n(nameref.sty (refcount.sty) (gettitlestring.sty))\n\nPackage hyperref Warning: Rerun to get /PageLabels entry.\n\n(mt-ptm.cfg) (mt-cmr.cfg) (umsa.fd) (mt-msa.cfg) (umsb.fd) (mt-msb.cfg)\n! Undefined control sequence.\n\\@noticestring -> \\@trackname \n                              \nl.28 \n     \nNo pages of output.\nTranscript written on main.log.\n===============================================================================\nerror: the XeTeX engine had an unrecoverable error\ncaused by: halted on potentially-recoverable error as specified\n\n20:08:45 [INFO] Compiled NeurIPS 2026 Beamer PDF slides: <project_dir>\n20:08:45 [INFO] All NeurIPS deliverables compiled! PPTX: <project_dir> | Paper PDF: <project_dir> | Beamer PDF: <project_dir>",
+  "logs": "19:25:27 [INFO] [50股全市场辩论加速] 轻量通道: gemini-3.5-flash-lite | 深度三步辩论通道: gemini-3.5-flash\n19:25:27 [INFO] [50股全市场辩论加速] 轻量通道: gemini-3.5-flash-lite | 深度三步辩论通道: gemini-3.5-flash\n19:25:27 [INFO] 运行 10 大行业 50 股完整融合系统 (M2_Ours_MS50)...\n19:25:27 [INFO] 运行 10 大行业 50 股完整融合系统 (M2_Ours_MS50)...\n19:57:45 [INFO] 运行 10 大行业 50 股原版 TradingAgents 基线 (B3_TA_MS50)...\n19:57:45 [INFO] 运行 10 大行业 50 股原版 TradingAgents 基线 (B3_TA_MS50)...\n20:00:12 [INFO] 阶段 4B 全市场 50 股扩展实验完成！融合系统累计收益=+6.43%, Sharpe=0.94, 最大回撤=-4.30%, API 节省=26.8%\n20:00:12 [INFO] 阶段 4B 全市场 50 股扩展实验完成！融合系统累计收益=+6.43%, Sharpe=0.94, 最大回撤=-4.30%, API 节省=26.8%\n20:00:13 [INFO] 执行命令: <project_dir> <project_dir>\n20:00:29 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n20:00:29 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n20:00:30 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n20:00:30 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n20:00:30 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\nTraceback (most recent call last):\n  File \"<project_dir>\", line 962, in <module>\n    run_stage5()\n  File \"<project_dir>\", line 946, in run_stage5\n    paper_pdf, paper_md = build_and_compile_neurips_paper(bundle, OUTPUT_DIR, logger=logger)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 138, in build_and_compile_neurips_paper\n    f\"{r['样本外RankIC']:+.4f} & {r['方向准确率']*100:.1f}\\\\% & \"\n                                  ~^^^^^^^^^^^^^^\nKeyError: '方向准确率'\n20:00:35 [ERROR] 流水线运行遇到异常: 子进程退出码非零 (1): <project_dir> <project_dir>\nTraceback (most recent call last):\n  File \"<project_dir>\", line 268, in main\n    run_streamed([str(VENV_PYTHON), str(PROJECT_ROOT / \"src\" / \"stage5_generate_pptx_and_deliverables.py\")], logger)\n  File \"<project_dir>\", line 58, in run_streamed\n    raise RuntimeError(f\"子进程退出码非零 ({ret}): {' '.join(str(x) for x in cmd)}\")\nRuntimeError: 子进程退出码非零 (1): <project_dir> <project_dir>\n20:06:22 [WARNING] Tectonic paper compile warning (1): false\n* \\@reversemarginfalse\n* (1in=72.27pt=25.4mm, 1cm=28.453pt)\n\n(nameref.sty (refcount.sty) (gettitlestring.sty))\n\nPackage hyperref Warning: Rerun to get /PageLabels entry.\n\n(mt-ptm.cfg) (mt-cmr.cfg) (umsa.fd) (mt-msa.cfg) (umsb.fd) (mt-msb.cfg)\n! Undefined control sequence.\n\\@noticestring -> \\@trackname \n                              \nl.28 \n     \nNo pages of output.\nTranscript written on main.log.\n===============================================================================\nerror: the XeTeX engine had an unrecoverable error\ncaused by: halted on potentially-recoverable error as specified\n\n20:08:45 [INFO] Compiled NeurIPS 2026 Beamer PDF slides: <project_dir>\n20:08:45 [INFO] All NeurIPS deliverables compiled! PPTX: <project_dir> | Paper PDF: <project_dir> | Beamer PDF: <project_dir>\n20:10:16 [INFO] Compiled camera-ready NeurIPS paper PDF: <project_dir>",
   "figures": [
     {
       "name": "fig00_method_architecture.png",
-      "mtime": 1796904177,
+      "mtime": 1796905057,
       "caption": "Fig 0 (NeurIPS Style): 整体方法架构流程图（全英极简顶会排版）"
     },
     {
       "name": "fig01_pit_fundamentals.png",
-      "mtime": 1796904178,
+      "mtime": 1796905058,
       "caption": "Fig 1 (NeurIPS Style): 20 只匿名科技股按实际披露日对齐的营收增速与利润率/研发分布"
     },
     {
       "name": "fig02_kronos_loss_and_mc_fan.png",
-      "mtime": 1796904179,
+      "mtime": 1796905059,
       "caption": "Fig 2 (NeurIPS Style): Kronos 防泄露微调收敛曲线 & 未来 5 日 32 路径蒙特卡洛扇形区间"
     },
     {
