@@ -2,9 +2,9 @@
   "state": {
     "project_title": "AI 量化选股与风控期末项目 · 实时进度看板",
     "started_at": "2026-12-10 15:53:19",
-    "updated_at": "2026-12-10 17:49:04",
+    "updated_at": "2026-12-10 17:49:23",
     "overall_status": "running",
-    "overall_progress": 69.5,
+    "overall_progress": 69.8,
     "current_banner": "阶段 4/5：正在验证 Gemini API 密钥并启动分级多角色多空辩论回测...",
     "stages": [
       {
@@ -44,8 +44,8 @@
         "title": "第 4 步：AI 多空辩论会 + 6 组策略模拟炒股回测",
         "owner": "成员 4",
         "status": "in_progress",
-        "progress": 7,
-        "detail": "融合策略多空辩论(M2): 已完成 36/660 个截面决策"
+        "progress": 8,
+        "detail": "融合策略多空辩论(M2): 已完成 48/660 个截面决策"
       },
       {
         "id": "stage5",
@@ -68,6 +68,16 @@
     },
     "recent_debates": [
       {
+        "asset": "TECH_ASSET_20",
+        "date": "2026-04-08",
+        "tier": "Pro 三步多空辩论",
+        "stance": "HOLD",
+        "conviction": "+0.20",
+        "bull": "标的凭借73.21%的营收高增与63.06%的净利率构筑坚实基本面，结合Kronos预测71.9%的正收益胜率与+6.16%的中位数回报，距52周高点回调12.05%后具备明确上行动能。 S",
+        "bear": "近5日+4.40%的无量反弹（成交量比仅0.82x）难以掩盖高企的6.79%路径标准差与-10.11%的5% CVaR极端下行风险，多头盈亏比严重失衡。 尾部下行风险极不对称，5% VaR达",
+        "judge": "尽管公司基本面与超七成上涨胜率极具吸引力，但短期无量反弹且潜在尾部亏损幅度超过上行空间，多头盈亏比尚未确立绝对优势。空头对极端下行风险的警示更为中肯，建议在波动率收敛前保持观望。"
+      },
+      {
         "asset": "TECH_ASSET_11",
         "date": "2026-03-31",
         "tier": "Pro 三步多空辩论",
@@ -87,7 +97,7 @@
   "gpu": {
     "name": "NVIDIA GeForce RTX 4060 Ti",
     "util": 31,
-    "mem_used": 2293,
+    "mem_used": 2305,
     "mem_total": 16380,
     "temp": 49
   },
