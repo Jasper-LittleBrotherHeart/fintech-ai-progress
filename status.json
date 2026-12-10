@@ -75,10 +75,10 @@
   },
   "gpu": {
     "name": "NVIDIA GeForce RTX 4060 Ti",
-    "util": 36,
-    "mem_used": 2012,
+    "util": 12,
+    "mem_used": 2093,
     "mem_total": 16380,
-    "temp": 48
+    "temp": 52
   },
   "has_api_key": false,
   "masked_key": "",
@@ -101,7 +101,7 @@
     },
     {
       "name": "fig04_scaling_and_calibration.png",
-      "mtime": 1796894912,
+      "mtime": 1796895323,
       "caption": "图 4：小/中/大三个尺寸 K 线模型效果对比 & 预测“上涨概率”准不准的校准图"
     }
   ]
