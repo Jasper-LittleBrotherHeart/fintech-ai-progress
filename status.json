@@ -2,7 +2,7 @@
   "state": {
     "project_title": "AI 量化选股与风控期末项目 · 实时进度看板",
     "started_at": "2026-12-10 15:53:19",
-    "updated_at": "2026-12-10 18:30:48",
+    "updated_at": "2026-12-10 18:32:25",
     "overall_status": "running",
     "overall_progress": 76.1,
     "current_banner": "阶段 4/5：正在验证 Gemini API 密钥并启动分级多角色多空辩论回测...",
@@ -45,7 +45,7 @@
         "owner": "成员 4",
         "status": "in_progress",
         "progress": 37,
-        "detail": "融合策略多空辩论(M2): 已完成 492/660 个截面决策"
+        "detail": "融合策略多空辩论(M2): 已完成 504/660 个截面决策"
       },
       {
         "id": "stage5",
@@ -136,8 +136,8 @@
   },
   "gpu": {
     "name": "NVIDIA GeForce RTX 4060 Ti",
-    "util": 22,
-    "mem_used": 2531,
+    "util": 21,
+    "mem_used": 2523,
     "mem_total": 16380,
     "temp": 51
   },
