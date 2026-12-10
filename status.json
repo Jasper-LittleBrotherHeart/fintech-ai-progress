@@ -2,10 +2,10 @@
   "state": {
     "project_title": "AI 量化选股与风控期末项目 · 实时进度看板",
     "started_at": "2026-12-10 15:53:19",
-    "updated_at": "2026-12-10 19:15:23",
+    "updated_at": "2026-12-10 19:16:03",
     "overall_status": "running",
-    "overall_progress": 71.7,
-    "current_banner": "阶段 4/5：正在验证 Gemini API 密钥并启动分级多角色多空辩论回测...",
+    "overall_progress": 73.8,
+    "current_banner": "第 5 步：正在开展 10 大 GICS 一级行业 50 股全市场大规模扩展实验（4万根K线 + 行业分散风控）...",
     "stages": [
       {
         "id": "stage0",
@@ -43,17 +43,17 @@
         "id": "stage4",
         "title": "第 4 步：科技股 AI 多空辩论 + 6 组消融回测",
         "owner": "成员 4",
-        "status": "in_progress",
-        "progress": 93,
-        "detail": "实名记忆偏见对照实验: 已完成 72/80 个截面决策"
+        "status": "done",
+        "progress": 100,
+        "detail": "6组消融回测完成 | 融合策略 Sharpe=0.77, 节省调用 29.7%"
       },
       {
         "id": "stage4b",
         "title": "第 5 步：10 大行业 50 股全市场大规模扩展验证",
         "owner": "全员联合",
-        "status": "pending",
-        "progress": 0,
-        "detail": "从单一科技股扩展至标普 10 大行业 50 股全市场（4万根K线+行业限仓风控）检验完整系统泛化力"
+        "status": "in_progress",
+        "progress": 4,
+        "detail": "拉取 10 大行业行情 (6/41): NKE [可选消费]"
       },
       {
         "id": "stage5",
@@ -72,9 +72,23 @@
       "样本外 RankIC (未微调→微调)": "0.0085 → 0.0047",
       "90%预测区间真实覆盖率": "65.8%",
       "纯K线概率选股夏普率": "0.87",
-      "胜率预期校准误差 (ECE)": "0.3009 (Brier=0.3550)"
+      "胜率预期校准误差 (ECE)": "0.3009 (Brier=0.3550)",
+      "融合策略累计收益": "+15.34%",
+      "融合策略年化夏普率": "0.77",
+      "融合策略最大回撤": "-17.56%",
+      "分级调用算力节省": "-29.7% 调用次数"
     },
     "recent_debates": [
+      {
+        "asset": "META",
+        "date": "2026-06-04",
+        "tier": "Pro 三步多空辩论",
+        "stance": "AVOID",
+        "conviction": "-0.60",
+        "bull": "尽管Kronos短期胜率仅为40.6%，但基于META强劲的基本面（营收同比增33.08%、营业利润率达40.62%）以及较52周高点已回调20.37%，Kronos模型预测的Q95上行空间",
+        "bear": "多头所谓的‘逢低布局’完全忽视了胜率低至40.6%与中位数-3.00%的下行趋势，在路径标准差高达6.04%且5% CVaR面临-9.18%尾部重挫风险的情况下，风险报酬比严重恶化。 下行尾",
+        "judge": "空头逻辑更具说服力，尽管公司基本面优秀，但短期胜率偏低且下行尾部风险剧烈。在5日CVaR高达-9.18%的情况下，博弈上行的风险收益比严重劣化。"
+      },
       {
         "asset": "AVGO",
         "date": "2026-06-04",
@@ -124,34 +138,25 @@
         "bull": "尽管Kronos模型给出5天胜率0.0%且均值预期-5.67%的极端超卖预测，但公司营收同比+73.21%、净利率高达+63.06%且长期负债率仅3.61%的顶级基本面，为股价在较52周高位",
         "bear": "多头所谓'基本面护城河'无法抵御动量崩塌与全市场仅5%广度的系统性压制，Kronos预测5日胜率为0.0%且均值预期达-5.67%，现价173.72美元下行通道已全面打开。 下行尾部风险极度",
         "judge": "空头观点明显更有说服力，因为短期全市场广度崩溃且模型给出的上涨概率为零，技术面下行压力极大。高达近14%的极端尾部亏损风险远超基本面短期护盘能力，当前抄底极度危险。"
-      },
-      {
-        "asset": "TECH_ASSET_01",
-        "date": "2026-11-17",
-        "tier": "Pro 三步多空辩论",
-        "stance": "AVOID",
-        "conviction": "-0.85",
-        "bull": "公司保持+34.45%的高营收增速且零长期负债，当前RSI已跌至35.1的超卖区间，为基本面扎实的高成长资产提供了左侧估值修复契机。 财报显示营业利润率为正（+5.04%）且研发费用率高达2",
-        "bear": "净利润率-8.27%的虚火增长掩盖不了下行趋势，叠加Kronos预测仅6.2%的正收益胜率与-17.60%的5% CVaR极度尾部暴露，盲目博弈超卖反弹将面临严重非对称下行风险。 资产当前年",
-        "judge": "空头观点更有说服力，模型预测的正收益胜率仅有6.2%且5% CVaR下跌尾部风险高达-17.60%，下行亏损严重不对称。虽然多头强调营收增速和零负债，但净利润仍处于亏损状态，微弱的基本面不足以抵御短期极端的破位下跌风险。"
       }
     ],
     "deliverables": [
       "pit_multimodal_context.parquet",
       "kronos_mc32_signals_full.parquet",
-      "kronos_scaling_comparison.csv"
+      "kronos_scaling_comparison.csv",
+      "ablation_6strategies_metrics.csv"
     ]
   },
   "gpu": {
     "name": "NVIDIA GeForce RTX 4060 Ti",
-    "util": 38,
-    "mem_used": 2602,
+    "util": 8,
+    "mem_used": 2614,
     "mem_total": 16380,
     "temp": 52
   },
   "has_api_key": false,
   "masked_key": "",
-  "logs": "    cls.raise_error(response.status_code, response_json, response)\n  File \"<project_dir>\", line 216, in raise_error\n    raise ClientError(status_code, response_json, response)\ngoogle.genai.errors.ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}\n17:38:42 [ERROR] 流水线运行遇到异常: 子进程退出码非零 (1): <project_dir> <project_dir>\nTraceback (most recent call last):\n  File \"<project_dir>\", line 255, in main\n    run_streamed([str(VENV_PYTHON), str(PROJECT_ROOT / \"src\" / \"stage4_gemini_debate_and_backtest.py\")], logger)\n  File \"<project_dir>\", line 58, in run_streamed\n    raise RuntimeError(f\"子进程退出码非零 ({ret}): {' '.join(str(x) for x in cmd)}\")\nRuntimeError: 子进程退出码非零 (1): <project_dir> <project_dir>\n17:47:53 [INFO] ========== 全自动实验流水线启动 (网络代理: http://127.0.0.1:7897) ==========\n17:47:57 [INFO] 检测到本地 GPU 虚拟环境已完整就绪 -> ENV_READY: 2.6.0+cu124 NVIDIA GeForce RTX 4060 Ti\n17:47:57 [INFO] 检测到阶段 1 产物已存在，直接复用缓存。\n17:47:57 [INFO] 检测到阶段 2 产物已存在，直接复用缓存。\n17:47:57 [INFO] 检测到阶段 3 产物已存在，直接复用缓存。\n17:47:57 [INFO] 执行命令: <project_dir> <project_dir>\n17:48:00 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n17:48:00 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n17:48:02 [INFO] [模型实测连通] gemini-3.8-flash -> OK\n17:48:02 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.8-flash\n17:48:02 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.8-flash\n17:48:02 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n17:48:02 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n17:48:02 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n17:48:02 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n17:55:53 [INFO] 已从 SEC 官方主表精确匹配 50/50 家跨行业上市公司 CIK。\n19:00:08 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:00:08 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:01:43 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:01:43 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:03:14 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...\n19:03:14 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...\n19:15:15 [INFO] ========== 全自动实验流水线启动 (网络代理: http://127.0.0.1:7897) ==========\n19:15:18 [INFO] 检测到本地 GPU 虚拟环境已完整就绪 -> ENV_READY: 2.6.0+cu124 NVIDIA GeForce RTX 4060 Ti\n19:15:18 [INFO] 检测到阶段 1 产物已存在，直接复用缓存。\n19:15:18 [INFO] 检测到阶段 2 产物已存在，直接复用缓存。\n19:15:18 [INFO] 检测到阶段 3 产物已存在，直接复用缓存。\n19:15:18 [INFO] 执行命令: <project_dir> <project_dir>\n19:15:22 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:15:22 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:15:23 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:15:23 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:15:23 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:15:23 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:15:23 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n19:15:23 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n19:15:23 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n19:15:23 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n19:15:23 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:15:23 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:15:23 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:15:23 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:15:23 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...\n19:15:23 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...",
+  "logs": "    run_streamed([str(VENV_PYTHON), str(PROJECT_ROOT / \"src\" / \"stage4_gemini_debate_and_backtest.py\")], logger)\n  File \"<project_dir>\", line 58, in run_streamed\n    raise RuntimeError(f\"子进程退出码非零 ({ret}): {' '.join(str(x) for x in cmd)}\")\nRuntimeError: 子进程退出码非零 (1): <project_dir> <project_dir>\n17:47:53 [INFO] ========== 全自动实验流水线启动 (网络代理: http://127.0.0.1:7897) ==========\n17:47:57 [INFO] 检测到本地 GPU 虚拟环境已完整就绪 -> ENV_READY: 2.6.0+cu124 NVIDIA GeForce RTX 4060 Ti\n17:47:57 [INFO] 检测到阶段 1 产物已存在，直接复用缓存。\n17:47:57 [INFO] 检测到阶段 2 产物已存在，直接复用缓存。\n17:47:57 [INFO] 检测到阶段 3 产物已存在，直接复用缓存。\n17:47:57 [INFO] 执行命令: <project_dir> <project_dir>\n17:48:00 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n17:48:00 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n17:48:02 [INFO] [模型实测连通] gemini-3.8-flash -> OK\n17:48:02 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.8-flash\n17:48:02 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.8-flash\n17:48:02 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n17:48:02 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n17:48:02 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n17:48:02 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n17:55:53 [INFO] 已从 SEC 官方主表精确匹配 50/50 家跨行业上市公司 CIK。\n19:00:08 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:00:08 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:01:43 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:01:43 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:03:14 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...\n19:03:14 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...\n19:15:15 [INFO] ========== 全自动实验流水线启动 (网络代理: http://127.0.0.1:7897) ==========\n19:15:18 [INFO] 检测到本地 GPU 虚拟环境已完整就绪 -> ENV_READY: 2.6.0+cu124 NVIDIA GeForce RTX 4060 Ti\n19:15:18 [INFO] 检测到阶段 1 产物已存在，直接复用缓存。\n19:15:18 [INFO] 检测到阶段 2 产物已存在，直接复用缓存。\n19:15:18 [INFO] 检测到阶段 3 产物已存在，直接复用缓存。\n19:15:18 [INFO] 执行命令: <project_dir> <project_dir>\n19:15:22 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:15:22 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:15:23 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:15:23 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:15:23 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:15:23 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:15:23 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n19:15:23 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n19:15:23 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n19:15:23 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n19:15:23 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:15:23 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:15:23 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:15:23 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:15:23 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...\n19:15:23 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...\n19:15:53 [INFO] 阶段 4 完成！融合策略(M2) 累计收益=+15.34%, Sharpe=0.77, 最大回撤=-17.56%, API 调用节省=29.7%\n19:15:53 [INFO] 阶段 4 完成！融合策略(M2) 累计收益=+15.34%, Sharpe=0.77, 最大回撤=-17.56%, API 调用节省=29.7%\n19:15:53 [INFO] 执行命令: <project_dir> <project_dir>\n19:15:54 [INFO] 已从 SEC 官方主表精确匹配 50/50 家跨行业上市公司 CIK。\n19:15:54 [INFO] 已从 SEC 官方主表精确匹配 50/50 家跨行业上市公司 CIK。\n19:15:54 [INFO] 全市场 50 股池：复用已有 9 股，增量拉取 41 只跨行业蓝筹股日 K 线...\n19:15:54 [INFO] 全市场 50 股池：复用已有 9 股，增量拉取 41 只跨行业蓝筹股日 K 线...",
   "figures": [
     {
       "name": "fig00_method_architecture.png",
@@ -177,6 +182,16 @@
       "name": "fig04_scaling_and_calibration.png",
       "mtime": 1796897703,
       "caption": "Fig 4 (NeurIPS Style): 4.1M / 24.7M / 102.3M 规模扩展对比 & 32 路径胜率校准曲线"
+    },
+    {
+      "name": "fig05_ablation_nav_and_drawdown.png",
+      "mtime": 1796901351,
+      "caption": "Fig 5 (NeurIPS Style): Tech-20 六组消融策略样本外净值与水下回撤曲线"
+    },
+    {
+      "name": "fig06_memory_bias_and_api_savings.png",
+      "mtime": 1796901352,
+      "caption": "Fig 6 (NeurIPS Style): 实名 vs 匿名大模型记忆偏见偏移 & 分级调用算力节省对比"
     }
   ]
 }
