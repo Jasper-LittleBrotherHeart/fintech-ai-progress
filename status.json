@@ -2,10 +2,10 @@
   "state": {
     "project_title": "AI 量化选股与风控期末项目 · 实时进度看板",
     "started_at": "2026-12-10 15:53:19",
-    "updated_at": "2026-12-10 19:59:58",
+    "updated_at": "2026-12-10 20:00:14",
     "overall_status": "running",
-    "overall_progress": 90.9,
-    "current_banner": "第 5 步：正在开展 10 大 GICS 一级行业 50 股全市场大规模扩展实验（4万根K线 + 行业分散风控）...",
+    "overall_progress": 93.0,
+    "current_banner": "Stage 6/6: Rendering NeurIPS English figures, 15-slide NeurIPS 2026 PPTX (with EN/ZH notes) & camera-ready NeurIPS paper PDF...",
     "stages": [
       {
         "id": "stage0",
@@ -51,17 +51,17 @@
         "id": "stage4b",
         "title": "第 5 步：10 大行业 50 股全市场大规模扩展验证",
         "owner": "全员联合",
-        "status": "in_progress",
-        "progress": 94,
-        "detail": "50股原版TradingAgents(B3): 已完成 1525/1650 个跨行业决策"
+        "status": "done",
+        "progress": 100,
+        "detail": "10大行业50股全市场验证完成 | Sharpe=0.94, 回撤=-4.3%"
       },
       {
         "id": "stage5",
         "title": "第 6 步：显著性检验 + 自动生成 15 分钟汇报 PPT",
         "owner": "成员 5",
-        "status": "pending",
-        "progress": 0,
-        "detail": "等待启动"
+        "status": "in_progress",
+        "progress": 12,
+        "detail": "Rendering minimal-text NeurIPS English figures (fig00..fig07) in vector PDF & 300-DPI PNG..."
       }
     ],
     "metrics": {
@@ -76,7 +76,9 @@
       "融合策略累计收益": "+15.34%",
       "融合策略年化夏普率": "0.77",
       "融合策略最大回撤": "-17.56%",
-      "分级调用算力节省": "-29.7% 调用次数"
+      "分级调用算力节省": "-29.7% 调用次数",
+      "50股全市场融合夏普率": "0.94 (收益 +6.4%)",
+      "50股全市场最大回撤": "-4.30%"
     },
     "recent_debates": [
       {
@@ -144,54 +146,60 @@
       "pit_multimodal_context.parquet",
       "kronos_mc32_signals_full.parquet",
       "kronos_scaling_comparison.csv",
-      "ablation_6strategies_metrics.csv"
+      "ablation_6strategies_metrics.csv",
+      "multisector50_ablation_metrics.csv"
     ]
   },
   "gpu": {
     "name": "NVIDIA GeForce RTX 4060 Ti",
-    "util": 38,
-    "mem_used": 4775,
+    "util": 44,
+    "mem_used": 3984,
     "mem_total": 16380,
     "temp": 50
   },
   "has_api_key": false,
   "masked_key": "",
-  "logs": "19:15:18 [INFO] 执行命令: <project_dir> <project_dir>\n19:15:22 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:15:22 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:15:23 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:15:23 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:15:23 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:15:23 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:15:23 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n19:15:23 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n19:15:23 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n19:15:23 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n19:15:23 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:15:23 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:15:23 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:15:23 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:15:23 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...\n19:15:23 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...\n19:15:53 [INFO] 阶段 4 完成！融合策略(M2) 累计收益=+15.34%, Sharpe=0.77, 最大回撤=-17.56%, API 调用节省=29.7%\n19:15:53 [INFO] 阶段 4 完成！融合策略(M2) 累计收益=+15.34%, Sharpe=0.77, 最大回撤=-17.56%, API 调用节省=29.7%\n19:15:53 [INFO] 执行命令: <project_dir> <project_dir>\n19:15:54 [INFO] 已从 SEC 官方主表精确匹配 50/50 家跨行业上市公司 CIK。\n19:15:54 [INFO] 已从 SEC 官方主表精确匹配 50/50 家跨行业上市公司 CIK。\n19:15:54 [INFO] 全市场 50 股池：复用已有 9 股，增量拉取 41 只跨行业蓝筹股日 K 线...\n19:15:54 [INFO] 全市场 50 股池：复用已有 9 股，增量拉取 41 只跨行业蓝筹股日 K 线...\n19:16:52 [INFO] 10 大行业 50 股日频行情已保存: 40,000 根 K 线\n19:16:52 [INFO] 10 大行业 50 股日频行情已保存: 40,000 根 K 线\n19:18:49 [INFO] 10 大行业 50 股 SEC 季度营收按披露日覆盖率: 50/50\n19:18:49 [INFO] 10 大行业 50 股 SEC 季度营收按披露日覆盖率: 50/50\n19:19:35 [INFO] 全市场 50 股滑动窗口: Train=15,500, Val=6,050, Test=8,200\n19:19:35 [INFO] 全市场 50 股滑动窗口: Train=15,500, Val=6,050, Test=8,200\nLoading weights from local directory\nLoading weights from local directory\n19:20:20 [INFO] [全行业50股 Kronos 微调 Epoch 1/4] Val Horizon Loss=3.05820 (Best=3.18301)\n19:20:20 [INFO] [全行业50股 Kronos 微调 Epoch 1/4] Val Horizon Loss=3.05820 (Best=3.18301)\n19:20:58 [INFO] [全行业50股 Kronos 微调 Epoch 2/4] Val Horizon Loss=2.65629 (Best=3.05820)\n19:20:58 [INFO] [全行业50股 Kronos 微调 Epoch 2/4] Val Horizon Loss=2.65629 (Best=3.05820)\n19:21:37 [INFO] [全行业50股 Kronos 微调 Epoch 3/4] Val Horizon Loss=2.51512 (Best=2.65629)\n19:21:37 [INFO] [全行业50股 Kronos 微调 Epoch 3/4] Val Horizon Loss=2.51512 (Best=2.65629)\n19:22:14 [INFO] [全行业50股 Kronos 微调 Epoch 4/4] Val Horizon Loss=2.48099 (Best=2.51512)\n19:22:14 [INFO] [全行业50股 Kronos 微调 Epoch 4/4] Val Horizon Loss=2.48099 (Best=2.51512)\nLoading weights from local directory\n19:25:22 [INFO] 全市场 50 股盲测调仓面板就绪: 33 个调仓周 x 50 股 = 1,650 个跨行业截面决策点\n19:25:22 [INFO] 全市场 50 股盲测调仓面板就绪: 33 个调仓周 x 50 股 = 1,650 个跨行业截面决策点\n19:25:25 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:25:25 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:25:26 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:25:26 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:25:26 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:25:26 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:25:27 [INFO] [50股全市场辩论加速] 轻量通道: gemini-3.5-flash-lite | 深度三步辩论通道: gemini-3.5-flash\n19:25:27 [INFO] [50股全市场辩论加速] 轻量通道: gemini-3.5-flash-lite | 深度三步辩论通道: gemini-3.5-flash\n19:25:27 [INFO] 运行 10 大行业 50 股完整融合系统 (M2_Ours_MS50)...\n19:25:27 [INFO] 运行 10 大行业 50 股完整融合系统 (M2_Ours_MS50)...\n19:57:45 [INFO] 运行 10 大行业 50 股原版 TradingAgents 基线 (B3_TA_MS50)...\n19:57:45 [INFO] 运行 10 大行业 50 股原版 TradingAgents 基线 (B3_TA_MS50)...",
+  "logs": "19:15:23 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:15:23 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:15:23 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:15:23 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:15:23 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n19:15:23 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n19:15:23 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n19:15:23 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n19:15:23 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:15:23 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:15:23 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:15:23 [INFO] 3/4 运行简单点预测拼接基线 M1 (仅拼接均值预测，无路径分布与多空辩论)...\n19:15:23 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...\n19:15:23 [INFO] 4/4 运行实名 vs 匿名大模型品牌记忆偏见实验 (80 个配对样本)...\n19:15:53 [INFO] 阶段 4 完成！融合策略(M2) 累计收益=+15.34%, Sharpe=0.77, 最大回撤=-17.56%, API 调用节省=29.7%\n19:15:53 [INFO] 阶段 4 完成！融合策略(M2) 累计收益=+15.34%, Sharpe=0.77, 最大回撤=-17.56%, API 调用节省=29.7%\n19:15:53 [INFO] 执行命令: <project_dir> <project_dir>\n19:15:54 [INFO] 已从 SEC 官方主表精确匹配 50/50 家跨行业上市公司 CIK。\n19:15:54 [INFO] 已从 SEC 官方主表精确匹配 50/50 家跨行业上市公司 CIK。\n19:15:54 [INFO] 全市场 50 股池：复用已有 9 股，增量拉取 41 只跨行业蓝筹股日 K 线...\n19:15:54 [INFO] 全市场 50 股池：复用已有 9 股，增量拉取 41 只跨行业蓝筹股日 K 线...\n19:16:52 [INFO] 10 大行业 50 股日频行情已保存: 40,000 根 K 线\n19:16:52 [INFO] 10 大行业 50 股日频行情已保存: 40,000 根 K 线\n19:18:49 [INFO] 10 大行业 50 股 SEC 季度营收按披露日覆盖率: 50/50\n19:18:49 [INFO] 10 大行业 50 股 SEC 季度营收按披露日覆盖率: 50/50\n19:19:35 [INFO] 全市场 50 股滑动窗口: Train=15,500, Val=6,050, Test=8,200\n19:19:35 [INFO] 全市场 50 股滑动窗口: Train=15,500, Val=6,050, Test=8,200\nLoading weights from local directory\nLoading weights from local directory\n19:20:20 [INFO] [全行业50股 Kronos 微调 Epoch 1/4] Val Horizon Loss=3.05820 (Best=3.18301)\n19:20:20 [INFO] [全行业50股 Kronos 微调 Epoch 1/4] Val Horizon Loss=3.05820 (Best=3.18301)\n19:20:58 [INFO] [全行业50股 Kronos 微调 Epoch 2/4] Val Horizon Loss=2.65629 (Best=3.05820)\n19:20:58 [INFO] [全行业50股 Kronos 微调 Epoch 2/4] Val Horizon Loss=2.65629 (Best=3.05820)\n19:21:37 [INFO] [全行业50股 Kronos 微调 Epoch 3/4] Val Horizon Loss=2.51512 (Best=2.65629)\n19:21:37 [INFO] [全行业50股 Kronos 微调 Epoch 3/4] Val Horizon Loss=2.51512 (Best=2.65629)\n19:22:14 [INFO] [全行业50股 Kronos 微调 Epoch 4/4] Val Horizon Loss=2.48099 (Best=2.51512)\n19:22:14 [INFO] [全行业50股 Kronos 微调 Epoch 4/4] Val Horizon Loss=2.48099 (Best=2.51512)\nLoading weights from local directory\n19:25:22 [INFO] 全市场 50 股盲测调仓面板就绪: 33 个调仓周 x 50 股 = 1,650 个跨行业截面决策点\n19:25:22 [INFO] 全市场 50 股盲测调仓面板就绪: 33 个调仓周 x 50 股 = 1,650 个跨行业截面决策点\n19:25:25 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:25:25 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n19:25:26 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:25:26 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:25:26 [INFO] [模型实测连通] gemini-3.5-flash -> OK\n19:25:26 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.5-flash\n19:25:27 [INFO] [50股全市场辩论加速] 轻量通道: gemini-3.5-flash-lite | 深度三步辩论通道: gemini-3.5-flash\n19:25:27 [INFO] [50股全市场辩论加速] 轻量通道: gemini-3.5-flash-lite | 深度三步辩论通道: gemini-3.5-flash\n19:25:27 [INFO] 运行 10 大行业 50 股完整融合系统 (M2_Ours_MS50)...\n19:25:27 [INFO] 运行 10 大行业 50 股完整融合系统 (M2_Ours_MS50)...\n19:57:45 [INFO] 运行 10 大行业 50 股原版 TradingAgents 基线 (B3_TA_MS50)...\n19:57:45 [INFO] 运行 10 大行业 50 股原版 TradingAgents 基线 (B3_TA_MS50)...\n20:00:12 [INFO] 阶段 4B 全市场 50 股扩展实验完成！融合系统累计收益=+6.43%, Sharpe=0.94, 最大回撤=-4.30%, API 节省=26.8%\n20:00:12 [INFO] 阶段 4B 全市场 50 股扩展实验完成！融合系统累计收益=+6.43%, Sharpe=0.94, 最大回撤=-4.30%, API 节省=26.8%\n20:00:13 [INFO] 执行命令: <project_dir> <project_dir>",
   "figures": [
     {
       "name": "fig00_method_architecture.png",
-      "mtime": 1796897882,
+      "mtime": 1796904015,
       "caption": "Fig 0 (NeurIPS Style): 整体方法架构流程图（全英极简顶会排版）"
     },
     {
       "name": "fig01_pit_fundamentals.png",
-      "mtime": 1796897587,
+      "mtime": 1796904016,
       "caption": "Fig 1 (NeurIPS Style): 20 只匿名科技股按实际披露日对齐的营收增速与利润率/研发分布"
     },
     {
       "name": "fig02_kronos_loss_and_mc_fan.png",
-      "mtime": 1796897588,
+      "mtime": 1796904017,
       "caption": "Fig 2 (NeurIPS Style): Kronos 防泄露微调收敛曲线 & 未来 5 日 32 路径蒙特卡洛扇形区间"
     },
     {
       "name": "fig03_kronos_zeroshot_vs_ft.png",
-      "mtime": 1796897702,
+      "mtime": 1796904021,
       "caption": "Fig 3 (NeurIPS Style): 2026 样本外盲测 —— 未微调 vs 防泄露微调 vs 32路径风险调整净值对比"
     },
     {
       "name": "fig04_scaling_and_calibration.png",
-      "mtime": 1796897703,
+      "mtime": 1796904022,
       "caption": "Fig 4 (NeurIPS Style): 4.1M / 24.7M / 102.3M 规模扩展对比 & 32 路径胜率校准曲线"
     },
     {
       "name": "fig05_ablation_nav_and_drawdown.png",
-      "mtime": 1796901351,
+      "mtime": 1796904023,
       "caption": "Fig 5 (NeurIPS Style): Tech-20 六组消融策略样本外净值与水下回撤曲线"
     },
     {
       "name": "fig06_memory_bias_and_api_savings.png",
-      "mtime": 1796902685,
+      "mtime": 1796904024,
       "caption": "Fig 6 (NeurIPS Style): 实名 vs 匿名大模型记忆偏见偏移 & 分级调用算力节省对比"
+    },
+    {
+      "name": "fig07_multisector50_expansion.png",
+      "mtime": 1796904025,
+      "caption": "Fig 7 (NeurIPS Style): 标普 10 大行业 50 股全市场大规模扩展净值 & GICS 行业收益归因"
     }
   ]
 }
