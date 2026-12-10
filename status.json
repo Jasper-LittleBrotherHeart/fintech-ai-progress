@@ -136,10 +136,10 @@
   },
   "gpu": {
     "name": "NVIDIA GeForce RTX 4060 Ti",
-    "util": 11,
-    "mem_used": 2202,
+    "util": 9,
+    "mem_used": 2359,
     "mem_total": 16380,
-    "temp": 47
+    "temp": 48
   },
   "has_api_key": false,
   "masked_key": "",
@@ -147,7 +147,7 @@
   "figures": [
     {
       "name": "fig00_method_architecture.png",
-      "mtime": 1796897586,
+      "mtime": 1796897882,
       "caption": "fig00_method_architecture.png"
     },
     {
