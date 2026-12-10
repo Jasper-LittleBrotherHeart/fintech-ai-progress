@@ -2,9 +2,9 @@
   "state": {
     "project_title": "AI 量化选股与风控期末项目 · 实时进度看板",
     "started_at": "2026-12-10 15:53:19",
-    "updated_at": "2026-12-10 18:13:33",
+    "updated_at": "2026-12-10 18:14:44",
     "overall_status": "running",
-    "overall_progress": 73.7,
+    "overall_progress": 73.9,
     "current_banner": "阶段 4/5：正在验证 Gemini API 密钥并启动分级多角色多空辩论回测...",
     "stages": [
       {
@@ -44,8 +44,8 @@
         "title": "第 4 步：AI 多空辩论会 + 6 组策略模拟炒股回测",
         "owner": "成员 4",
         "status": "in_progress",
-        "progress": 26,
-        "detail": "融合策略多空辩论(M2): 已完成 336/660 个截面决策"
+        "progress": 27,
+        "detail": "融合策略多空辩论(M2): 已完成 348/660 个截面决策"
       },
       {
         "id": "stage5",
@@ -136,10 +136,10 @@
   },
   "gpu": {
     "name": "NVIDIA GeForce RTX 4060 Ti",
-    "util": 97,
-    "mem_used": 3316,
+    "util": 11,
+    "mem_used": 2332,
     "mem_total": 16380,
-    "temp": 60
+    "temp": 45
   },
   "has_api_key": false,
   "masked_key": "",
@@ -162,12 +162,12 @@
     },
     {
       "name": "fig03_kronos_zeroshot_vs_ft.png",
-      "mtime": 1796893192,
+      "mtime": 1796897702,
       "caption": "图 3：2026 年盲测期（4–11月）—— K 线模型微调前后 & 加入暴跌风险控制后的收益对比"
     },
     {
       "name": "fig04_scaling_and_calibration.png",
-      "mtime": 1796896102,
+      "mtime": 1796897703,
       "caption": "图 4：小/中/大三个尺寸 K 线模型效果对比 & 预测“上涨概率”准不准的校准图"
     }
   ]
