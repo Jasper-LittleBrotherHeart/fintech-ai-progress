@@ -2,9 +2,9 @@
   "state": {
     "project_title": "AI 量化选股与风控期末项目 · 实时进度看板",
     "started_at": "2026-12-10 15:53:19",
-    "updated_at": "2026-12-10 17:50:00",
+    "updated_at": "2026-12-10 17:50:25",
     "overall_status": "running",
-    "overall_progress": 70.0,
+    "overall_progress": 70.2,
     "current_banner": "阶段 4/5：正在验证 Gemini API 密钥并启动分级多角色多空辩论回测...",
     "stages": [
       {
@@ -44,8 +44,8 @@
         "title": "第 4 步：AI 多空辩论会 + 6 组策略模拟炒股回测",
         "owner": "成员 4",
         "status": "in_progress",
-        "progress": 9,
-        "detail": "融合策略多空辩论(M2): 已完成 72/660 个截面决策"
+        "progress": 10,
+        "detail": "融合策略多空辩论(M2): 已完成 84/660 个截面决策"
       },
       {
         "id": "stage5",
@@ -67,6 +67,16 @@
       "胜率预期校准误差 (ECE)": "0.3009 (Brier=0.3550)"
     },
     "recent_debates": [
+      {
+        "asset": "TECH_ASSET_08",
+        "date": "2026-04-29",
+        "tier": "Pro 三步多空辩论",
+        "stance": "AVOID",
+        "conviction": "-0.75",
+        "bull": "尽管短期技术面超买引致Kronos模型预测均值回撤-3.74%，但公司+34.11%的YoY营收高增与仅3.05%的极低长期负债率确立了优质基本面护城河，距52周新高仅-3.08%的强势格局",
+        "bear": "该标的20日暴涨65.71%且RSI高达76.2已引发严重技术超买，Kronos预测5天胜率仅6.2%且上行空间极度压制至Q95的+0.01%，多头所谓的回调吸筹实为逆势接飞刀。 极端下行非",
+        "judge": "空头关于短期暴涨后胜率极低且面临严重下行尾部风险的警示更有说服力。多头虽有稳健基本面支撑，但短期赔率极差且无法抵御深幅回调风险。"
+      },
       {
         "asset": "TECH_ASSET_07",
         "date": "2026-04-15",
@@ -107,7 +117,7 @@
   "gpu": {
     "name": "NVIDIA GeForce RTX 4060 Ti",
     "util": 34,
-    "mem_used": 2491,
+    "mem_used": 2298,
     "mem_total": 16380,
     "temp": 50
   },
