@@ -2,9 +2,9 @@
   "state": {
     "project_title": "AI 量化选股与风控期末项目 · 实时进度看板",
     "started_at": "2026-12-10 15:53:19",
-    "updated_at": "2026-12-10 17:49:23",
+    "updated_at": "2026-12-10 17:50:00",
     "overall_status": "running",
-    "overall_progress": 69.8,
+    "overall_progress": 70.0,
     "current_banner": "阶段 4/5：正在验证 Gemini API 密钥并启动分级多角色多空辩论回测...",
     "stages": [
       {
@@ -44,8 +44,8 @@
         "title": "第 4 步：AI 多空辩论会 + 6 组策略模拟炒股回测",
         "owner": "成员 4",
         "status": "in_progress",
-        "progress": 8,
-        "detail": "融合策略多空辩论(M2): 已完成 48/660 个截面决策"
+        "progress": 9,
+        "detail": "融合策略多空辩论(M2): 已完成 72/660 个截面决策"
       },
       {
         "id": "stage5",
@@ -67,6 +67,16 @@
       "胜率预期校准误差 (ECE)": "0.3009 (Brier=0.3550)"
     },
     "recent_debates": [
+      {
+        "asset": "TECH_ASSET_07",
+        "date": "2026-04-15",
+        "tier": "Pro 三步多空辩论",
+        "stance": "HOLD",
+        "conviction": "+0.15",
+        "bull": "标的凭借21.66%的营收增长与零长期负债的稳健基本面，叠加Kronos预测78.1%的正收益胜率与+9.32%的收益中位数，具备强劲的超额修复动能。 SEC披露显示其营业利润率高达31.7",
+        "bear": "标的5日暴涨18.62%且RSI逼近超买区（66.6），在年化波动率高达64.2%背景下，Kronos模型显示路径标准差达10.43%且5% CVaR深达-14.67%，多头动量逻辑严重忽视",
+        "judge": "空头强调的短期暴涨超买及近15%的下行尾部风险极具说服力，当前盈亏比不足以支撑追高。多头虽有扎实基本面和高胜率加持，但在年化波动率超60%的背景下建议保持观望以规避回撤。"
+      },
       {
         "asset": "TECH_ASSET_20",
         "date": "2026-04-08",
@@ -96,10 +106,10 @@
   },
   "gpu": {
     "name": "NVIDIA GeForce RTX 4060 Ti",
-    "util": 31,
-    "mem_used": 2305,
+    "util": 34,
+    "mem_used": 2491,
     "mem_total": 16380,
-    "temp": 49
+    "temp": 50
   },
   "has_api_key": false,
   "masked_key": "",
