@@ -2,9 +2,9 @@
   "state": {
     "project_title": "AI 量化选股与风控期末项目 · 实时进度看板",
     "started_at": "2026-12-10 15:53:19",
-    "updated_at": "2026-12-10 18:49:36",
+    "updated_at": "2026-12-10 19:00:26",
     "overall_status": "running",
-    "overall_progress": 78.3,
+    "overall_progress": 79.2,
     "current_banner": "阶段 4/5：正在验证 Gemini API 密钥并启动分级多角色多空辩论回测...",
     "stages": [
       {
@@ -44,8 +44,8 @@
         "title": "第 4 步：AI 多空辩论会 + 6 组策略模拟炒股回测",
         "owner": "成员 4",
         "status": "in_progress",
-        "progress": 47,
-        "detail": "融合策略多空辩论(M2): 已完成 648/660 个截面决策"
+        "progress": 51,
+        "detail": "原版 TradingAgents 基线(B3): 已完成 108/660 个截面决策"
       },
       {
         "id": "stage5",
@@ -67,6 +67,16 @@
       "胜率预期校准误差 (ECE)": "0.3009 (Brier=0.3550)"
     },
     "recent_debates": [
+      {
+        "asset": "TECH_ASSET_01",
+        "date": "2026-11-17",
+        "tier": "Pro 三步多空辩论",
+        "stance": "AVOID",
+        "conviction": "-0.85",
+        "bull": "公司保持+34.45%的高营收增速且零长期负债，当前RSI已跌至35.1的超卖区间，为基本面扎实的高成长资产提供了左侧估值修复契机。 财报显示营业利润率为正（+5.04%）且研发费用率高达2",
+        "bear": "净利润率-8.27%的虚火增长掩盖不了下行趋势，叠加Kronos预测仅6.2%的正收益胜率与-17.60%的5% CVaR极度尾部暴露，盲目博弈超卖反弹将面临严重非对称下行风险。 资产当前年",
+        "judge": "空头观点更有说服力，模型预测的正收益胜率仅有6.2%且5% CVaR下跌尾部风险高达-17.60%，下行亏损严重不对称。虽然多头强调营收增速和零负债，但净利润仍处于亏损状态，微弱的基本面不足以抵御短期极端的破位下跌风险。"
+      },
       {
         "asset": "TECH_ASSET_18",
         "date": "2026-10-20",
@@ -116,16 +126,6 @@
         "bull": "标的凭借85.50%的同比营收增速与53.92%的高营业利润率展现出极强基本面韧性，在距52周高点回调26.01%且MACD柱状线转正(+0.338%)的背景下，Kronos第95百分位(+",
         "bear": "多头博弈+5.72%极端修复纯属幸存者偏差，标的正收益胜率仅21.9%、预期均值-2.27%，在5.93%的路径标准差震荡下无法对冲-9.85%的5% CVaR深幅尾部风险。 风险收益比严重",
         "judge": "空头论据更有说服力，标的短期正收益概率仅约两成且面临近10%的严重尾部下跌风险。多头仅凭基本面押注反弹无法对冲极度失衡的风险收益比，当前应果断规避。"
-      },
-      {
-        "asset": "TECH_ASSET_19",
-        "date": "2026-10-06",
-        "tier": "Pro 三步多空辩论",
-        "stance": "BUY",
-        "conviction": "+0.75",
-        "bull": "标的依托+345.72%的营收爆发与68.13%的净利率基本面，结合Kronos预测5日90.6%的高胜率及+14.11%的均值回报，当前调整提供极佳做多胜率。 SEC财报印证极致盈利质量（",
-        "bear": "财报利好已在1555.69的极高基准价位充分计价，T-6日业绩落地后股价5日走弱-1.83%且MACD柱转负(-0.117%)，多头盲信90.6%胜率完全忽视了10.63%的5日路径标准差及",
-        "judge": "多头论据明显更具说服力，公司极其强劲的营收爆发力与极高净利率构筑了坚实的基本面壁垒。虽然尾部波动率偏高，但超九成的上涨胜率与极佳的预期赔率使得风险收益比清晰占优。"
       }
     ],
     "deliverables": [
@@ -136,14 +136,14 @@
   },
   "gpu": {
     "name": "NVIDIA GeForce RTX 4060 Ti",
-    "util": 15,
-    "mem_used": 2404,
+    "util": 38,
+    "mem_used": 2870,
     "mem_total": 16380,
-    "temp": 51
+    "temp": 52
   },
   "has_api_key": false,
   "masked_key": "",
-  "logs": "    response = self._request(http_request, http_options, stream=False)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 2163, in _request\n    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 470, in __call__\n    do = self.iter(retry_state=retry_state)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 371, in iter\n    result = action(retry_state)\n             ^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 413, in exc_check\n    raise retry_exc.reraise()\n          ^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 184, in reraise\n    raise self.last_attempt.result()\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"python\", line 449, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"python\", line 401, in __get_result\n    raise self._exception\n  File \"<project_dir>\", line 473, in __call__\n    result = fn(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 2140, in _request_once\n    errors.APIError.raise_for_response(response)\n  File \"<project_dir>\", line 187, in raise_for_response\n    cls.raise_error(response.status_code, response_json, response)\n  File \"<project_dir>\", line 216, in raise_error\n    raise ClientError(status_code, response_json, response)\ngoogle.genai.errors.ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}\n17:38:42 [ERROR] 流水线运行遇到异常: 子进程退出码非零 (1): <project_dir> <project_dir>\nTraceback (most recent call last):\n  File \"<project_dir>\", line 255, in main\n    run_streamed([str(VENV_PYTHON), str(PROJECT_ROOT / \"src\" / \"stage4_gemini_debate_and_backtest.py\")], logger)\n  File \"<project_dir>\", line 58, in run_streamed\n    raise RuntimeError(f\"子进程退出码非零 ({ret}): {' '.join(str(x) for x in cmd)}\")\nRuntimeError: 子进程退出码非零 (1): <project_dir> <project_dir>\n17:47:53 [INFO] ========== 全自动实验流水线启动 (网络代理: http://127.0.0.1:7897) ==========\n17:47:57 [INFO] 检测到本地 GPU 虚拟环境已完整就绪 -> ENV_READY: 2.6.0+cu124 NVIDIA GeForce RTX 4060 Ti\n17:47:57 [INFO] 检测到阶段 1 产物已存在，直接复用缓存。\n17:47:57 [INFO] 检测到阶段 2 产物已存在，直接复用缓存。\n17:47:57 [INFO] 检测到阶段 3 产物已存在，直接复用缓存。\n17:47:57 [INFO] 执行命令: <project_dir> <project_dir>\n17:48:00 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n17:48:00 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n17:48:02 [INFO] [模型实测连通] gemini-3.8-flash -> OK\n17:48:02 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.8-flash\n17:48:02 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.8-flash\n17:48:02 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n17:48:02 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n17:48:02 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n17:48:02 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n17:55:53 [INFO] 已从 SEC 官方主表精确匹配 50/50 家跨行业上市公司 CIK。",
+  "logs": "  File \"<project_dir>\", line 2163, in _request\n    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 470, in __call__\n    do = self.iter(retry_state=retry_state)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 371, in iter\n    result = action(retry_state)\n             ^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 413, in exc_check\n    raise retry_exc.reraise()\n          ^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 184, in reraise\n    raise self.last_attempt.result()\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"python\", line 449, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"python\", line 401, in __get_result\n    raise self._exception\n  File \"<project_dir>\", line 473, in __call__\n    result = fn(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^\n  File \"<project_dir>\", line 2140, in _request_once\n    errors.APIError.raise_for_response(response)\n  File \"<project_dir>\", line 187, in raise_for_response\n    cls.raise_error(response.status_code, response_json, response)\n  File \"<project_dir>\", line 216, in raise_error\n    raise ClientError(status_code, response_json, response)\ngoogle.genai.errors.ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}\n17:38:42 [ERROR] 流水线运行遇到异常: 子进程退出码非零 (1): <project_dir> <project_dir>\nTraceback (most recent call last):\n  File \"<project_dir>\", line 255, in main\n    run_streamed([str(VENV_PYTHON), str(PROJECT_ROOT / \"src\" / \"stage4_gemini_debate_and_backtest.py\")], logger)\n  File \"<project_dir>\", line 58, in run_streamed\n    raise RuntimeError(f\"子进程退出码非零 ({ret}): {' '.join(str(x) for x in cmd)}\")\nRuntimeError: 子进程退出码非零 (1): <project_dir> <project_dir>\n17:47:53 [INFO] ========== 全自动实验流水线启动 (网络代理: http://127.0.0.1:7897) ==========\n17:47:57 [INFO] 检测到本地 GPU 虚拟环境已完整就绪 -> ENV_READY: 2.6.0+cu124 NVIDIA GeForce RTX 4060 Ti\n17:47:57 [INFO] 检测到阶段 1 产物已存在，直接复用缓存。\n17:47:57 [INFO] 检测到阶段 2 产物已存在，直接复用缓存。\n17:47:57 [INFO] 检测到阶段 3 产物已存在，直接复用缓存。\n17:47:57 [INFO] 执行命令: <project_dir> <project_dir>\n17:48:00 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n17:48:00 [INFO] [模型实测连通] gemini-3.5-flash-lite -> OK\n17:48:02 [INFO] [模型实测连通] gemini-3.8-flash -> OK\n17:48:02 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.8-flash\n17:48:02 [INFO] 最终选定分级模型 | 轻量快速通道: gemini-3.5-flash-lite | 深度多空辩论通道: gemini-3.8-flash\n17:48:02 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n17:48:02 [INFO] 样本外盲测周频调仓面板: 33 个调仓周 x 20 只标的 = 660 个决策点\n17:48:02 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n17:48:02 [INFO] 1/4 运行融合策略 M2 (匿名盲测 + 32路径概率分布 + 分歧触发多空辩论)...\n17:55:53 [INFO] 已从 SEC 官方主表精确匹配 50/50 家跨行业上市公司 CIK。\n19:00:08 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...\n19:00:08 [INFO] 2/4 运行原版多智能体基线 B3 (无 Kronos 概率预测)...",
   "figures": [
     {
       "name": "fig00_method_architecture.png",
